@@ -1,0 +1,9 @@
+[
+  {"speaker": "agent", "text": "Hi, thanks for calling SecureLife Auto Insurance, how can I help you today?", "ts_ms": 0},
+  {"speaker": "customer", "text": "Hi, I wanted to get a quote for my sedan, a 2019 Honda Civic.", "ts_ms": 3000},
+  {"speaker": "agent", "text": "Sure, let me pull that up for you, one moment.", "ts_ms": 6000},
+  {"speaker": "customer", "text": "Sounds good, and yeah I also have a motorcycle as well that I ride on weekends.", "ts_ms": 10000},
+  {"speaker": "agent", "text": "Got it. So for the Civic, our standard rate would be around 1200 dollars a year.", "ts_ms": 14000},
+  {"speaker": "customer", "text": "Okay that sounds reasonable.", "ts_ms": 18000},
+  {"speaker": "agent", "text": "Great, I'll email you the paperwork for the Civic today.", "ts_ms": 21000}
+]

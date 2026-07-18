@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>SecureLife Voice Agent — Web Calling Interface</title>
+<style>
+  body { font-family: -apple-system, Segoe UI, Arial, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; background:#f7f7f8; }
+  h1 { font-size: 20px; }
+  #log { background:#fff; border:1px solid #ddd; border-radius:8px; padding:16px; height:420px; overflow-y:auto; }
+  .agent { color:#0b5fff; margin:8px 0; }
+  .customer { color:#111; margin:8px 0; text-align:right; }
+  .meta { color:#888; font-size:12px; }
+  #controls { margin-top:16px; display:flex; gap:10px; align-items:center; }
+  button { padding:10px 16px; border-radius:6px; border:none; cursor:pointer; font-size:14px; }
+  #callBtn { background:#0b5fff; color:#fff; }
+  #callBtn.active { background:#d33; }
+  #status { color:#666; font-size:13px; }
+</style>
+</head>
+<body>
+<h1>SecureLife Health Insurance — Voice Agent (Q1 web calling interface)</h1>
+<p class="meta">
+  Uses the browser's built-in microphone (SpeechRecognition) and speaker
+  (speechSynthesis) — no telephony account needed to try it. In production this
+  same agent (agent.py) would sit behind Twilio/Vapi/Retell instead of this page,
+  with zero changes to the dialogue logic.
+</p>
+<div id="log"></div>
+<div id="controls">
+  <button id="callBtn">Start Call</button>
+  <span id="status">Idle</span>
+</div>
+
+<script>
+const API = "http://localhost:8802";
+let sessionId = null;
+let recognizing = false;
+let recognition = null;
+
+const SpeechRecognitionImpl = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+function log(speaker, text) {
+  const div = document.getElementById("log");
+  const p = document.createElement("p");
+  p.className = speaker;
+  p.textContent = (speaker === "agent" ? "Agent: " : "You: ") + text;
+  div.appendChild(p);
+  div.scrollTop = div.scrollHeight;
+}
+
+function speak(text, onEnd) {
+  const utter = new SpeechSynthesisUtterance(text);
+  utter.onend = onEnd;
+  window.speechSynthesis.speak(utter);
+}
+
+function setStatus(s) { document.getElementById("status").textContent = s; }
+
+async function startCall() {
+  const res = await fetch(API + "/start", { method: "POST", body: "{}" });
+  const data = await res.json();
+  sessionId = data.session_id;
+  log("agent", data.agent_text);
+  setStatus("Agent speaking...");
+  speak(data.agent_text, () => { if (!data.ended) listen(); });
+}
+
+async function sendTurn(text) {
+  log("customer", text);
+  setStatus("Thinking...");
+  const res = await fetch(API + "/turn", {
+    method: "POST",
+    body: JSON.stringify({ session_id: sessionId, text: text }),
+  });
+  const data = await res.json();
+  log("agent", data.agent_text);
+  setStatus("Agent speaking...");
+  speak(data.agent_text, () => {
+    if (!data.ended) { listen(); } else { setStatus("Call ended."); stopCall(); }
+  });
+}
+
+function listen() {
+  if (!SpeechRecognitionImpl) {
+    setStatus("SpeechRecognition not supported in this browser — use Chrome, or type in the box below.");
+    return;
+  }
+  setStatus("Listening...");
+  recognition = new SpeechRecognitionImpl();
+  recognition.lang = "en-IN";
+  recognition.interimResults = false;
+  recognition.onresult = (e) => {
+    const text = e.results[0][0].transcript;
+    sendTurn(text);
+  };
+  recognition.onerror = () => setStatus("Mic error — try again or type below.");
+  recognition.start();
+}
+
+document.getElementById("callBtn").addEventListener("click", () => {
+  const btn = document.getElementById("callBtn");
+  if (!sessionId) {
+    btn.textContent = "End Call";
+    btn.classList.add("active");
+    startCall();
+  } else {
+    stopCall();
+  }
+});
+
+function stopCall() {
+  sessionId = null;
+  const btn = document.getElementById("callBtn");
+  btn.textContent = "Start Call";
+  btn.classList.remove("active");
+  if (recognition) recognition.stop();
+}
+</script>
+
+<hr>
+<p class="meta">No mic? Type a reply and press Enter (fallback text-mode, uses the same backend):</p>
+<input id="textInput" style="width:100%;padding:8px" placeholder="Type your reply and hit Enter...">
+<script>
+document.getElementById("textInput").addEventListener("keydown", (e) => {
+  if (e.key === "Enter" && e.target.value.trim()) {
+    if (!sessionId) { startCall(); }
+    else { sendTurn(e.target.value.trim()); }
+    e.target.value = "";
+  }
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+[
+  {"speaker": "agent", "text": "Hi, thanks for calling, how can I help you today?", "ts_ms": 0},
+  {"speaker": "customer", "text": "Yeah so, I used to have another car but I sold it last year, just have the Civic now.", "ts_ms": 3000},
+  {"speaker": "agent", "text": "Sure, let's look into coverage options for your Civic.", "ts_ms": 6000},
+  {"speaker": "customer", "text": "My neighbor's car got broken into recently, kind of scary.", "ts_ms": 10000},
+  {"speaker": "agent", "text": "That's unfortunate to hear, thankfully we do cover theft.", "ts_ms": 13000},
+  {"speaker": "customer", "text": "Great, just great, another form to fill out I guess.", "ts_ms": 17000},
+  {"speaker": "agent", "text": "It's a short form, should only take two minutes.", "ts_ms": 20000},
+  {"speaker": "customer", "text": "Sure sure, no big deal, let's just get it done.", "ts_ms": 23000}
+]

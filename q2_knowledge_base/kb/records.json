@@ -1,0 +1,292 @@
+[
+  {
+    "record_id": "kb_website_dump_home_000",
+    "chunk_id": "kb_website_dump_home_000_c0",
+    "title": "SecureLife - Company Overview",
+    "text": "SecureLife Health Insurance - Protecting What Matters Most\nWelcome to SecureLife Health Insurance. We are India's trusted partner for\nhealth protection, serving over 2 million families since 2009. Our health\nplans are designed to give you cashless treatment at 8,500+ network\nhospitals across the country.\nWhy choose SecureLife?\n- Cashless claim settlement at network hospitals\nWhy choose SecureLife?\n- No claim bonus up to 50% of sum insured",
+    "category": "company_overview",
+    "source": "website_dump_home.txt (section 1/2)",
+    "version": "1.0",
+    "pii": false
+  },
+  {
+    "record_id": "kb_website_dump_home_001",
+    "chunk_id": "kb_website_dump_home_001_c0",
+    "title": "SecureLife - Company Overview",
+    "text": "Why choose SecureLife?\n- Cover for pre-existing diseases after waiting period\nWhy choose SecureLife?\n- Free annual health check-up for policyholders",
+    "category": "company_overview",
+    "source": "website_dump_home.txt (section 2/2)",
+    "version": "1.0",
+    "pii": false
+  },
+  {
+    "record_id": "kb_website_dump_products_000",
+    "chunk_id": "kb_website_dump_products_000_c0",
+    "title": "SecureLife Health Insurance Plans",
+    "text": "Our Health Insurance Plans\nSecureLife Basic Plan\nThe Basic plan provides sum insured options of 3 Lakh, 5 Lakh, and 10 Lakh.\nIt covers hospitalization expenses, day-care procedures, and ambulance\ncharges up to Rs 2,000 per hospitalization. Pre-existing conditions are\ncovered after a waiting period of 36 months. The premium\n(what customers pay each year) starts from Rs 6,500 per year for a 30\nyear old individual.",
+    "category": "product",
+    "source": "website_dump_products.txt (section 1/3)",
+    "version": "1.0",
+    "pii": false
+  },
+  {
+    "record_id": "kb_website_dump_products_001",
+    "chunk_id": "kb_website_dump_products_001_c0",
+    "title": "SecureLife Health Insurance Plans",
+    "text": "SecureLife Advantage Plan\nThe Advantage plan increases sum insured options to 10 Lakh, 15 Lakh, and\n25 Lakh. It includes everything in Basic plus maternity cover after a\nwaiting period of 24 months, and a free annual health check-up. The\npremium for this plan starts from Rs 11,200 per year for a 30 year\nold individual.",
+    "category": "product",
+    "source": "website_dump_products.txt (section 2/3)",
+    "version": "1.0",
+    "pii": false
+  },
+  {
+    "record_id": "kb_website_dump_products_002",
+    "chunk_id": "kb_website_dump_products_002_c0",
+    "title": "SecureLife Health Insurance Plans",
+    "text": "SecureLife Senior Citizen Plan\nDesigned for individuals aged 61-75. sum insured options of 3 Lakh and 5\nLakh. Pre-existing disease waiting period is reduced to 24 months. Premium\nstarts from Rs 18,000 per year.",
+    "category": "product",
+    "source": "website_dump_products.txt (section 3/3)",
+    "version": "1.0",
+    "pii": false
+  },
+  {
+    "record_id": "kb_duplicate_marketing_copy_000",
+    "chunk_id": "kb_duplicate_marketing_copy_000_c0",
+    "title": "SecureLife Health Insurance Plans (Partner Mirror)",
+    "text": "Our Health Insurance Plans (Partner Mirror Page)",
+    "category": "product",
+    "source": "duplicate_marketing_copy.txt (section 1/1)",
+    "version": "1.0",
+    "pii": false
+  },
+  {
+    "record_id": "kb_policy_wordings_pdf_extract_000",
+    "chunk_id": "kb_policy_wordings_pdf_extract_000_c0",
+    "title": "SecureLife Policy Wordings v3.2",
+    "text": "SECTION 4: WAITING PERIODS\n4.1 Initial waiting period: All plans carry an initial waiting period of 30\ndays from policy commencement, except for accidental hospitalization\nwhich is covered from day one.",
+    "category": "policy",
+    "source": "policy_wordings_pdf_extract.txt (section 1/5)",
+    "version": "1.0",
+    "pii": false
+  },
+  {
+    "record_id": "kb_policy_wordings_pdf_extract_001",
+    "chunk_id": "kb_policy_wordings_pdf_extract_001_c0",
+    "title": "SecureLife Policy Wordings v3.2",
+    "text": "4.2 Pre-existing disease (PED) waiting period: Any condition, ailment, or\ninjury for which the insured had signs, symptoms, or was diagnosed within\n48 months prior to policy issuance is treated as pre-existing. Basic and\nAdvantage plans cover PEDs after a continuous 36-month waiting period.\nThe Senior Citizen plan reduces this to 24 months.",
+    "category": "policy",
+    "source": "policy_wordings_pdf_extract.txt (section 2/5)",
+    "version": "1.0",
+    "pii": false
+  },
+  {
+    "record_id": "kb_policy_wordings_pdf_extract_002",
+    "chunk_id": "kb_policy_wordings_pdf_extract_002_c0",
+    "title": "SecureLife Policy Wordings v3.2",
+    "text": "4.3 Specific illness waiting period: Treatment for cataract, hernia,\njoint replacement, and kidney stone removal is subject to a 24-month\nwaiting period across all plans.",
+    "category": "policy",
+    "source": "policy_wordings_pdf_extract.txt (section 3/5)",
+    "version": "1.0",
+    "pii": false
+  },
+  {
+    "record_id": "kb_policy_wordings_pdf_extract_003",
+    "chunk_id": "kb_policy_wordings_pdf_extract_003_c0",
+    "title": "SecureLife Policy Wordings v3.2",
+    "text": "SECTION 7: CLAIM PROCESS\n7.1 Cashless claims: Present your e-card at any network hospital. The\nhospital's insurance desk will send a pre-authorization request to\nSecureLife. Approval is typically issued within 2-4 hours for routine\ncases.\n7.2 Reimbursement claims: For non-network hospitals, submit original\nbills, discharge summary, and claim form within 30 days of discharge.",
+    "category": "policy",
+    "source": "policy_wordings_pdf_extract.txt (section 4/5)",
+    "version": "1.0",
+    "pii": false
+  },
+  {
+    "record_id": "kb_policy_wordings_pdf_extract_004",
+    "chunk_id": "kb_policy_wordings_pdf_extract_004_c0",
+    "title": "SecureLife Policy Wordings v3.2",
+    "text": "SECTION 9: EXCLUSIONS\nThe policy does not cover cosmetic surgery (unless due to accident),\nself-inflicted injury, treatment outside India, or claims arising during\nthe initial 30-day waiting period (except accidents).",
+    "category": "policy",
+    "source": "policy_wordings_pdf_extract.txt (section 5/5)",
+    "version": "1.0",
+    "pii": false
+  },
+  {
+    "record_id": "kb_qualification_rules_000",
+    "chunk_id": "kb_qualification_rules_000_c0",
+    "title": "Lead Qualification & Eligibility Rules",
+    "text": "LEAD QUALIFICATION AND ELIGIBILITY RULES - INTERNAL\nEligibility for new health insurance policy:\n- Applicant age must be between 18 and 65 years for Basic/Advantage plans.\nEligibility for new health insurance policy:\n- Applicants aged 61-75 are only eligible for the Senior Citizen plan.\nEligibility for new health insurance policy:\n- Above 75 years: not eligible for new policy issuance (refer to underwriting team).",
+    "category": "qualification",
+    "source": "qualification_rules.txt (section 1/5)",
+    "version": "1.0",
+    "pii": false
+  },
+  {
+    "record_id": "kb_qualification_rules_001",
+    "chunk_id": "kb_qualification_rules_001_c0",
+    "title": "Lead Qualification & Eligibility Rules",
+    "text": "Eligibility for new health insurance policy:\n- Applicant must be an Indian resident with valid ID proof (Aadhaar/PAN/Passport).\nEligibility for new health insurance policy:\n- Smokers and tobacco users can still be insured but attract a 15-25% premium loading.",
+    "category": "qualification",
+    "source": "qualification_rules.txt (section 2/5)",
+    "version": "1.0",
+    "pii": false
+  },
+  {
+    "record_id": "kb_qualification_rules_002",
+    "chunk_id": "kb_qualification_rules_002_c0",
+    "title": "Lead Qualification & Eligibility Rules",
+    "text": "Eligibility for new health insurance policy:\n- Applicants with existing diagnosed critical illness (cancer, kidney failure, heart surgery in last 2 years) require medical underwriting before quote can be finalized and cannot be given an instant quote over a call.\nEligibility for new health insurance policy:\n- Minimum sum insured for instant online/call qualification is 3 Lakh.",
+    "category": "qualification",
+    "source": "qualification_rules.txt (section 3/5)",
+    "version": "1.0",
+    "pii": false
+  },
+  {
+    "record_id": "kb_qualification_rules_003",
+    "chunk_id": "kb_qualification_rules_003_c0",
+    "title": "Lead Qualification & Eligibility Rules",
+    "text": "Eligibility for new health insurance policy:\n- A lead is considered QUALIFIED if: age is in range, resident of India, no disqualifying critical illness requiring underwriting, and contact details (name + phone number) are captured.\nEligibility for new health insurance policy:\n- A lead is INCOMPLETE if age, city, or contact number is missing.",
+    "category": "qualification",
+    "source": "qualification_rules.txt (section 4/5)",
+    "version": "1.0",
+    "pii": false
+  },
+  {
+    "record_id": "kb_qualification_rules_004",
+    "chunk_id": "kb_qualification_rules_004_c0",
+    "title": "Lead Qualification & Eligibility Rules",
+    "text": "Eligibility for new health insurance policy:\n- A lead should be ESCALATED to a human agent if: applicant has a critical illness needing underwriting, applicant requests to speak to a human, applicant is angry or dissatisfied, or the query is outside the scope of this knowledge base.",
+    "category": "qualification",
+    "source": "qualification_rules.txt (section 5/5)",
+    "version": "1.0",
+    "pii": false
+  },
+  {
+    "record_id": "kb_faq_table_000",
+    "chunk_id": "kb_faq_table_000_c0",
+    "title": "FAQ: Can I port my existing policy to SecureLife?",
+    "text": "Q: Can I port my existing policy to SecureLife?\nA: Yes. Portability is allowed at renewal time with no fresh waiting period for equivalent sum insured, provided you apply 45 days before your current policy expires.",
+    "category": "faq",
+    "source": "faq_table.csv / faq row 0",
+    "version": "1.0",
+    "pii": false
+  },
+  {
+    "record_id": "kb_faq_table_001",
+    "chunk_id": "kb_faq_table_001_c0",
+    "title": "FAQ: Is COVID-19 treatment covered?",
+    "text": "Q: Is COVID-19 treatment covered?\nA: Yes, COVID-19 hospitalization is covered like any other illness, subject to the standard 30-day initial waiting period for new policies.",
+    "category": "faq",
+    "source": "faq_table.csv / faq row 1",
+    "version": "1.0",
+    "pii": false
+  },
+  {
+    "record_id": "kb_faq_table_002",
+    "chunk_id": "kb_faq_table_002_c0",
+    "title": "FAQ: Do you cover maternity expenses?",
+    "text": "Q: Do you cover maternity expenses?\nA: Only the Advantage plan covers maternity, after a 24-month waiting period, capped at Rs 50,000 for normal delivery and Rs 75,000 for C-section.",
+    "category": "faq",
+    "source": "faq_table.csv / faq row 2",
+    "version": "1.0",
+    "pii": false
+  },
+  {
+    "record_id": "kb_faq_table_003",
+    "chunk_id": "kb_faq_table_003_c0",
+    "title": "FAQ: What is the free-look period?",
+    "text": "Q: What is the free-look period?\nA: You can cancel your policy within 15 days of receiving the policy document for a full refund, provided no claim has been made.",
+    "category": "faq",
+    "source": "faq_table.csv / faq row 3",
+    "version": "1.0",
+    "pii": false
+  },
+  {
+    "record_id": "kb_faq_table_004",
+    "chunk_id": "kb_faq_table_004_c0",
+    "title": "FAQ: Can I add family members to my policy?",
+    "text": "Q: Can I add family members to my policy?\nA: Yes, floater plans allow spouse and up to 2 dependent children to be covered under one sum insured.",
+    "category": "faq",
+    "source": "faq_table.csv / faq row 4",
+    "version": "1.0",
+    "pii": false
+  },
+  {
+    "record_id": "kb_faq_table_005",
+    "chunk_id": "kb_faq_table_005_c0",
+    "title": "FAQ: How do I renew my policy?",
+    "text": "Q: How do I renew my policy?\nA: Renewal reminders are sent 30 days before expiry via SMS and email. Renewal can be completed online, via the app, or by calling customer support.",
+    "category": "faq",
+    "source": "faq_table.csv / faq row 5",
+    "version": "1.0",
+    "pii": false
+  },
+  {
+    "record_id": "kb_faq_table_006",
+    "chunk_id": "kb_faq_table_006_c0",
+    "title": "FAQ: What happens if I miss my renewal date?",
+    "text": "Q: What happens if I miss my renewal date?\nA: A grace period of 30 days is provided. Coverage is suspended during the grace period and reinstated on payment, but claims during the lapse window are not payable.",
+    "category": "faq",
+    "source": "faq_table.csv / faq row 6",
+    "version": "1.0",
+    "pii": false
+  },
+  {
+    "record_id": "kb_objection_handling_000",
+    "chunk_id": "kb_objection_handling_000_c0",
+    "title": "Objection Handling Guide",
+    "text": "OBJECTION HANDLING GUIDE - CUSTOMER FACING RESPONSES\nObjection: \"Your premium is too high compared to other companies.\"\nResponse: Acknowledge the concern about the premium and highlight the value: 8,500+\ncashless network hospitals, no-claim bonus up to 50%, and free annual health\ncheck-ups. Offer to compare a lower sum-insured option if budget is the constraint.",
+    "category": "objection",
+    "source": "objection_handling.txt (section 1/5)",
+    "version": "1.0",
+    "pii": false
+  },
+  {
+    "record_id": "kb_objection_handling_001",
+    "chunk_id": "kb_objection_handling_001_c0",
+    "title": "Objection Handling Guide",
+    "text": "Objection: \"I already have insurance through my employer.\"\nResponse: Employer group cover typically ends when you leave the job. An individual\nSecureLife policy continues regardless of employment and builds no-claim bonus\nover time. Suggest it as a supplementary/top-up cover.",
+    "category": "objection",
+    "source": "objection_handling.txt (section 2/5)",
+    "version": "1.0",
+    "pii": false
+  },
+  {
+    "record_id": "kb_objection_handling_002",
+    "chunk_id": "kb_objection_handling_002_c0",
+    "title": "Objection Handling Guide",
+    "text": "Objection: \"I don't trust that claims will actually get settled.\"\nResponse: Share that SecureLife maintains a claim settlement ratio and cashless\nprocessing at network hospitals is typically approved within 2-4 hours for\nroutine cases (see Policy Wordings Section 7).",
+    "category": "objection",
+    "source": "objection_handling.txt (section 3/5)",
+    "version": "1.0",
+    "pii": false
+  },
+  {
+    "record_id": "kb_objection_handling_003",
+    "chunk_id": "kb_objection_handling_003_c0",
+    "title": "Objection Handling Guide",
+    "text": "Objection: \"I need to think about it / talk to my family.\"\nResponse: Respect the request. Offer to send a summary via SMS/email and schedule\na follow-up call at a convenient time, rather than pressuring for an immediate\ndecision.",
+    "category": "objection",
+    "source": "objection_handling.txt (section 4/5)",
+    "version": "1.0",
+    "pii": false
+  },
+  {
+    "record_id": "kb_objection_handling_004",
+    "chunk_id": "kb_objection_handling_004_c0",
+    "title": "Objection Handling Guide",
+    "text": "Objection: \"I have a pre-existing condition, will I even be covered?\"\nResponse: Pre-existing diseases are covered after a waiting period (36 months for\nBasic/Advantage, 24 months for Senior Citizen). Conditions requiring major\nongoing treatment may need medical underwriting - in that case escalate to a\nhuman specialist rather than quoting instantly.",
+    "category": "objection",
+    "source": "objection_handling.txt (section 5/5)",
+    "version": "1.0",
+    "pii": false
+  },
+  {
+    "record_id": "kb_customer_form_with_pii_000",
+    "chunk_id": "kb_customer_form_with_pii_000_c0",
+    "title": "Sample Lead Capture Form",
+    "text": "LEAD CAPTURE FORM SAMPLE (raw source, contains PII - must be flagged before use)\nName: Rohan Mehta\nPhone: [REDACTED_PHONE_IN]\nEmail: [REDACTED_EMAIL]\nPAN: [REDACTED_PAN]\nAadhaar: [REDACTED_AADHAAR]\nDOB: [REDACTED_DOB]\nCity: Pune\nPlan of interest: Advantage Plan, 10 Lakh sum insured\nNotes: Customer called back after missing renewal, wants to re-qualify.",
+    "category": "customer_data",
+    "source": "customer_form_with_pii.txt (section 1/1)",
+    "version": "1.0",
+    "pii": true
+  }
+]

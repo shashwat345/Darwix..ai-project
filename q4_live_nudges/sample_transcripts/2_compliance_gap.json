@@ -1,0 +1,7 @@
+[
+  {"speaker": "agent", "text": "Hi, thanks for calling, how can I help?", "ts_ms": 0},
+  {"speaker": "customer", "text": "I'd like a quote for health insurance for myself.", "ts_ms": 3000},
+  {"speaker": "agent", "text": "Sure. Based on your age, the premium for our Advantage plan would be about 11,200 rupees per year.", "ts_ms": 7000},
+  {"speaker": "customer", "text": "Okay, that works for me, let's proceed with that.", "ts_ms": 11000},
+  {"speaker": "agent", "text": "Perfect, I'll get that set up for you right away.", "ts_ms": 14000}
+]

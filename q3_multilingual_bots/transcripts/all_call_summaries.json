@@ -1,0 +1,36 @@
+{
+  "ph_call_1_cooperative_taglish": {
+    "call_id": "ph_call_1_cooperative_taglish",
+    "state": "ENDED",
+    "escalated": false,
+    "slots": {
+      "beneficiary": "Spouse ko po, si Maria",
+      "monthly_budget": "Around 2000 pesos siguro po monthly"
+    }
+  },
+  "ph_call_2_objection_escalation": {
+    "call_id": "ph_call_2_objection_escalation",
+    "state": "ENDED",
+    "escalated": true,
+    "slots": {
+      "beneficiary": "Yung mga anak ko po, dalawa",
+      "monthly_budget": null
+    }
+  },
+  "id_call_1_cooperative_colloquial_accent": {
+    "call_id": "id_call_1_cooperative_colloquial_accent",
+    "state": "ENDED",
+    "escalated": false,
+    "slots": {
+      "promise_to_pay_date": "Sekitar tanggal 18-19 lah bu, abis gajian"
+    }
+  },
+  "id_call_2_objection_terms_escalation": {
+    "call_id": "id_call_2_objection_terms_escalation",
+    "state": "ENDED",
+    "escalated": true,
+    "slots": {
+      "promise_to_pay_date": null
+    }
+  }
+}

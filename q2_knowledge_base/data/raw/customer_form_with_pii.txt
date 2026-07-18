@@ -1,0 +1,11 @@
+LEAD CAPTURE FORM SAMPLE (raw source, contains PII - must be flagged before use)
+
+Name: Rohan Mehta
+Phone: +91 98765 43210
+Email: rohan.mehta1985@example.com
+PAN: ABCPM1234D
+Aadhaar: 2345 6789 0123
+DOB: 14-03-1985
+City: Pune
+Plan of interest: Advantage Plan, 10 Lakh sum insured
+Notes: Customer called back after missing renewal, wants to re-qualify.

@@ -1,0 +1,212 @@
+{
+  "how much is the premium for the advantage plan": [
+    {
+      "record_id": "kb_website_dump_products_001",
+      "chunk_id": "kb_website_dump_products_001_c0",
+      "title": "SecureLife Health Insurance Plans",
+      "text": "SecureLife Advantage Plan\nThe Advantage plan increases sum insured options to 10 Lakh, 15 Lakh, and\n25 Lakh. It includes everything in Basic plus maternity cover after a\nwaiting period of 24 months, and a free annual health check-up. The\npremium for this plan starts from Rs 11,200 per year for a 30 year\nold individual.",
+      "category": "product",
+      "source": "website_dump_products.txt (section 2/3)",
+      "version": "1.0",
+      "pii": false,
+      "score": 0.3105
+    },
+    {
+      "record_id": "kb_objection_handling_000",
+      "chunk_id": "kb_objection_handling_000_c0",
+      "title": "Objection Handling Guide",
+      "text": "OBJECTION HANDLING GUIDE - CUSTOMER FACING RESPONSES\nObjection: \"Your premium is too high compared to other companies.\"\nResponse: Acknowledge the concern about the premium and highlight the value: 8,500+\ncashless network hospitals, no-claim bonus up to 50%, and free annual health\ncheck-ups. Offer to compare a lower sum-insured option if budget is the constraint.",
+      "category": "objection",
+      "source": "objection_handling.txt (section 1/5)",
+      "version": "1.0",
+      "pii": false,
+      "score": 0.2412
+    },
+    {
+      "record_id": "kb_policy_wordings_pdf_extract_001",
+      "chunk_id": "kb_policy_wordings_pdf_extract_001_c0",
+      "title": "SecureLife Policy Wordings v3.2",
+      "text": "4.2 Pre-existing disease (PED) waiting period: Any condition, ailment, or\ninjury for which the insured had signs, symptoms, or was diagnosed within\n48 months prior to policy issuance is treated as pre-existing. Basic and\nAdvantage plans cover PEDs after a continuous 36-month waiting period.\nThe Senior Citizen plan reduces this to 24 months.",
+      "category": "policy",
+      "source": "policy_wordings_pdf_extract.txt (section 2/5)",
+      "version": "1.0",
+      "pii": false,
+      "score": 0.1675
+    }
+  ],
+  "what is the waiting period for pre-existing diseases": [
+    {
+      "record_id": "kb_website_dump_home_001",
+      "chunk_id": "kb_website_dump_home_001_c0",
+      "title": "SecureLife - Company Overview",
+      "text": "Why choose SecureLife?\n- Cover for pre-existing diseases after waiting period\nWhy choose SecureLife?\n- Free annual health check-up for policyholders",
+      "category": "company_overview",
+      "source": "website_dump_home.txt (section 2/2)",
+      "version": "1.0",
+      "pii": false,
+      "score": 0.3435
+    },
+    {
+      "record_id": "kb_policy_wordings_pdf_extract_001",
+      "chunk_id": "kb_policy_wordings_pdf_extract_001_c0",
+      "title": "SecureLife Policy Wordings v3.2",
+      "text": "4.2 Pre-existing disease (PED) waiting period: Any condition, ailment, or\ninjury for which the insured had signs, symptoms, or was diagnosed within\n48 months prior to policy issuance is treated as pre-existing. Basic and\nAdvantage plans cover PEDs after a continuous 36-month waiting period.\nThe Senior Citizen plan reduces this to 24 months.",
+      "category": "policy",
+      "source": "policy_wordings_pdf_extract.txt (section 2/5)",
+      "version": "1.0",
+      "pii": false,
+      "score": 0.3004
+    },
+    {
+      "record_id": "kb_objection_handling_004",
+      "chunk_id": "kb_objection_handling_004_c0",
+      "title": "Objection Handling Guide",
+      "text": "Objection: \"I have a pre-existing condition, will I even be covered?\"\nResponse: Pre-existing diseases are covered after a waiting period (36 months for\nBasic/Advantage, 24 months for Senior Citizen). Conditions requiring major\nongoing treatment may need medical underwriting - in that case escalate to a\nhuman specialist rather than quoting instantly.",
+      "category": "objection",
+      "source": "objection_handling.txt (section 5/5)",
+      "version": "1.0",
+      "pii": false,
+      "score": 0.2958
+    }
+  ],
+  "am I eligible if I am 70 years old": [
+    {
+      "record_id": "kb_qualification_rules_000",
+      "chunk_id": "kb_qualification_rules_000_c0",
+      "title": "Lead Qualification & Eligibility Rules",
+      "text": "LEAD QUALIFICATION AND ELIGIBILITY RULES - INTERNAL\nEligibility for new health insurance policy:\n- Applicant age must be between 18 and 65 years for Basic/Advantage plans.\nEligibility for new health insurance policy:\n- Applicants aged 61-75 are only eligible for the Senior Citizen plan.\nEligibility for new health insurance policy:\n- Above 75 years: not eligible for new policy issuance (refer to underwriting team).",
+      "category": "qualification",
+      "source": "qualification_rules.txt (section 1/5)",
+      "version": "1.0",
+      "pii": false,
+      "score": 0.2194
+    },
+    {
+      "record_id": "kb_faq_table_006",
+      "chunk_id": "kb_faq_table_006_c0",
+      "title": "FAQ: What happens if I miss my renewal date?",
+      "text": "Q: What happens if I miss my renewal date?\nA: A grace period of 30 days is provided. Coverage is suspended during the grace period and reinstated on payment, but claims during the lapse window are not payable.",
+      "category": "faq",
+      "source": "faq_table.csv / faq row 6",
+      "version": "1.0",
+      "pii": false,
+      "score": 0.1122
+    },
+    {
+      "record_id": "kb_objection_handling_004",
+      "chunk_id": "kb_objection_handling_004_c0",
+      "title": "Objection Handling Guide",
+      "text": "Objection: \"I have a pre-existing condition, will I even be covered?\"\nResponse: Pre-existing diseases are covered after a waiting period (36 months for\nBasic/Advantage, 24 months for Senior Citizen). Conditions requiring major\nongoing treatment may need medical underwriting - in that case escalate to a\nhuman specialist rather than quoting instantly.",
+      "category": "objection",
+      "source": "objection_handling.txt (section 5/5)",
+      "version": "1.0",
+      "pii": false,
+      "score": 0.1101
+    }
+  ],
+  "is COVID-19 treatment covered": [
+    {
+      "record_id": "kb_faq_table_001",
+      "chunk_id": "kb_faq_table_001_c0",
+      "title": "FAQ: Is COVID-19 treatment covered?",
+      "text": "Q: Is COVID-19 treatment covered?\nA: Yes, COVID-19 hospitalization is covered like any other illness, subject to the standard 30-day initial waiting period for new policies.",
+      "category": "faq",
+      "source": "faq_table.csv / faq row 1",
+      "version": "1.0",
+      "pii": false,
+      "score": 0.7063
+    },
+    {
+      "record_id": "kb_objection_handling_004",
+      "chunk_id": "kb_objection_handling_004_c0",
+      "title": "Objection Handling Guide",
+      "text": "Objection: \"I have a pre-existing condition, will I even be covered?\"\nResponse: Pre-existing diseases are covered after a waiting period (36 months for\nBasic/Advantage, 24 months for Senior Citizen). Conditions requiring major\nongoing treatment may need medical underwriting - in that case escalate to a\nhuman specialist rather than quoting instantly.",
+      "category": "objection",
+      "source": "objection_handling.txt (section 5/5)",
+      "version": "1.0",
+      "pii": false,
+      "score": 0.1382
+    },
+    {
+      "record_id": "kb_policy_wordings_pdf_extract_002",
+      "chunk_id": "kb_policy_wordings_pdf_extract_002_c0",
+      "title": "SecureLife Policy Wordings v3.2",
+      "text": "4.3 Specific illness waiting period: Treatment for cataract, hernia,\njoint replacement, and kidney stone removal is subject to a 24-month\nwaiting period across all plans.",
+      "category": "policy",
+      "source": "policy_wordings_pdf_extract.txt (section 3/5)",
+      "version": "1.0",
+      "pii": false,
+      "score": 0.0975
+    }
+  ],
+  "your price is too high compared to other companies": [
+    {
+      "record_id": "kb_objection_handling_000",
+      "chunk_id": "kb_objection_handling_000_c0",
+      "title": "Objection Handling Guide",
+      "text": "OBJECTION HANDLING GUIDE - CUSTOMER FACING RESPONSES\nObjection: \"Your premium is too high compared to other companies.\"\nResponse: Acknowledge the concern about the premium and highlight the value: 8,500+\ncashless network hospitals, no-claim bonus up to 50%, and free annual health\ncheck-ups. Offer to compare a lower sum-insured option if budget is the constraint.",
+      "category": "objection",
+      "source": "objection_handling.txt (section 1/5)",
+      "version": "1.0",
+      "pii": false,
+      "score": 0.4092
+    },
+    {
+      "record_id": "kb_faq_table_001",
+      "chunk_id": "kb_faq_table_001_c0",
+      "title": "FAQ: Is COVID-19 treatment covered?",
+      "text": "Q: Is COVID-19 treatment covered?\nA: Yes, COVID-19 hospitalization is covered like any other illness, subject to the standard 30-day initial waiting period for new policies.",
+      "category": "faq",
+      "source": "faq_table.csv / faq row 1",
+      "version": "1.0",
+      "pii": false,
+      "score": 0.123
+    },
+    {
+      "record_id": "kb_faq_table_000",
+      "chunk_id": "kb_faq_table_000_c0",
+      "title": "FAQ: Can I port my existing policy to SecureLife?",
+      "text": "Q: Can I port my existing policy to SecureLife?\nA: Yes. Portability is allowed at renewal time with no fresh waiting period for equivalent sum insured, provided you apply 45 days before your current policy expires.",
+      "category": "faq",
+      "source": "faq_table.csv / faq row 0",
+      "version": "1.0",
+      "pii": false,
+      "score": 0.0879
+    }
+  ],
+  "do you cover cancer treatment happening right now": [
+    {
+      "record_id": "kb_faq_table_002",
+      "chunk_id": "kb_faq_table_002_c0",
+      "title": "FAQ: Do you cover maternity expenses?",
+      "text": "Q: Do you cover maternity expenses?\nA: Only the Advantage plan covers maternity, after a 24-month waiting period, capped at Rs 50,000 for normal delivery and Rs 75,000 for C-section.",
+      "category": "faq",
+      "source": "faq_table.csv / faq row 2",
+      "version": "1.0",
+      "pii": false,
+      "score": 0.2008
+    },
+    {
+      "record_id": "kb_objection_handling_001",
+      "chunk_id": "kb_objection_handling_001_c0",
+      "title": "Objection Handling Guide",
+      "text": "Objection: \"I already have insurance through my employer.\"\nResponse: Employer group cover typically ends when you leave the job. An individual\nSecureLife policy continues regardless of employment and builds no-claim bonus\nover time. Suggest it as a supplementary/top-up cover.",
+      "category": "objection",
+      "source": "objection_handling.txt (section 2/5)",
+      "version": "1.0",
+      "pii": false,
+      "score": 0.1379
+    },
+    {
+      "record_id": "kb_policy_wordings_pdf_extract_004",
+      "chunk_id": "kb_policy_wordings_pdf_extract_004_c0",
+      "title": "SecureLife Policy Wordings v3.2",
+      "text": "SECTION 9: EXCLUSIONS\nThe policy does not cover cosmetic surgery (unless due to accident),\nself-inflicted injury, treatment outside India, or claims arising during\nthe initial 30-day waiting period (except accidents).",
+      "category": "policy",
+      "source": "policy_wordings_pdf_extract.txt (section 5/5)",
+      "version": "1.0",
+      "pii": false,
+      "score": 0.1111
+    }
+  ]
+}

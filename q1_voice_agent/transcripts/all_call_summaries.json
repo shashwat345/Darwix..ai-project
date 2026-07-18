@@ -1,0 +1,77 @@
+{
+  "call_1_cooperative": {
+    "call_id": "call_1_cooperative",
+    "slots": {
+      "name": "Priya Sharma",
+      "age": 34,
+      "city": "Bangalore",
+      "phone": "9876543210",
+      "smoker": false,
+      "critical_illness": false
+    },
+    "status": "QUALIFIED",
+    "escalated": false,
+    "escalation_reason": null,
+    "state": "ENDED"
+  },
+  "call_2_objection": {
+    "call_id": "call_2_objection",
+    "slots": {
+      "name": "Rahul Verma",
+      "age": 45,
+      "city": "Mumbai",
+      "phone": "9812345678",
+      "smoker": false,
+      "critical_illness": false
+    },
+    "status": "QUALIFIED",
+    "escalated": false,
+    "escalation_reason": null,
+    "state": "ENDED"
+  },
+  "call_3_incomplete_conflicting": {
+    "call_id": "call_3_incomplete_conflicting",
+    "slots": {
+      "name": "Ankit",
+      "age": 32,
+      "city": null,
+      "phone": null,
+      "smoker": false,
+      "critical_illness": false
+    },
+    "status": "INCOMPLETE",
+    "escalated": false,
+    "escalation_reason": null,
+    "state": "ENDED"
+  },
+  "call_4_out_of_scope": {
+    "call_id": "call_4_out_of_scope",
+    "slots": {
+      "name": "Neha Kapoor",
+      "age": 38,
+      "city": "Delhi",
+      "phone": "9123456780",
+      "smoker": false,
+      "critical_illness": false
+    },
+    "status": "QUALIFIED",
+    "escalated": false,
+    "escalation_reason": null,
+    "state": "ENDED"
+  },
+  "call_5_human_escalation": {
+    "call_id": "call_5_human_escalation",
+    "slots": {
+      "name": "Vikram",
+      "age": 52,
+      "city": "Chennai",
+      "phone": "9988776655",
+      "smoker": null,
+      "critical_illness": null
+    },
+    "status": "ESCALATED",
+    "escalated": true,
+    "escalation_reason": "explicit_human_request_or_frustration",
+    "state": "ENDED"
+  }
+}

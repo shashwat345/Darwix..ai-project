@@ -1,0 +1,10 @@
+[
+  {"speaker": "agent", "text": "Hi, thanks for calling, this is Sam, how can I help?", "ts_ms": 0},
+  {"speaker": "customer", "text": "I've called about this billing issue twice already this week.", "ts_ms": 3000},
+  {"speaker": "agent", "text": "I'm sorry to hear that, let me pull up your account.", "ts_ms": 6000},
+  {"speaker": "customer", "text": "This is ridiculous, I've said this twice now and nothing has changed.", "ts_ms": 10000},
+  {"speaker": "agent", "text": "I understand, give me one more moment to check the details.", "ts_ms": 13000},
+  {"speaker": "customer", "text": "Honestly I'm getting really frustrated with this whole process.", "ts_ms": 17000},
+  {"speaker": "agent", "text": "That's completely fair, I can see the duplicate charge now and I'm reversing it.", "ts_ms": 20000},
+  {"speaker": "customer", "text": "Okay, thank you, I appreciate you sorting it out.", "ts_ms": 24000}
+]

@@ -1,0 +1,4 @@
+# Everything else in this repo is Python 3.10+ standard library only
+# (http.server, re, json, difflib, statistics, etc.) -- by design, so the
+# whole submission runs with zero external API keys or heavy installs.
+numpy>=1.24

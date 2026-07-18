@@ -1,0 +1,479 @@
+[
+  {
+    "scenario": "1_missed_cross_sell.json",
+    "chunks": [
+      {
+        "ts_ms": 0,
+        "speaker": "agent",
+        "text": "Hi, thanks for calling SecureLife Auto Insurance, how can I help you today?",
+        "latency_ms": {
+          "asr": 166.78,
+          "signal_extraction": 0.09,
+          "nudge_generation": 0.02,
+          "delivery": 0.0,
+          "end_to_end": 166.88
+        }
+      },
+      {
+        "ts_ms": 3000,
+        "speaker": "customer",
+        "text": "Hi, I wanted to get a quote for my sedan, a 2019 Honda Civic.",
+        "latency_ms": {
+          "asr": 112.53,
+          "signal_extraction": 0.11,
+          "nudge_generation": 0.01,
+          "delivery": 0.0,
+          "end_to_end": 112.64
+        }
+      },
+      {
+        "ts_ms": 6000,
+        "speaker": "agent",
+        "text": "Sure, let me pull that up for you, one moment.",
+        "latency_ms": {
+          "asr": 156.64,
+          "signal_extraction": 0.07,
+          "nudge_generation": 0.02,
+          "delivery": 0.0,
+          "end_to_end": 156.73
+        }
+      },
+      {
+        "ts_ms": 10000,
+        "speaker": "customer",
+        "text": "Sounds good, and yeah I also have a motorcycle as well that I ride on weekends.",
+        "latency_ms": {
+          "asr": 95.57,
+          "signal_extraction": 0.17,
+          "nudge_generation": 0.05,
+          "delivery": 1.29,
+          "end_to_end": 97.07
+        }
+      },
+      {
+        "ts_ms": 14000,
+        "speaker": "agent",
+        "text": "Got it. So for the Civic, our standard rate would be around 1200 dollars a year.",
+        "latency_ms": {
+          "asr": 57.08,
+          "signal_extraction": 0.11,
+          "nudge_generation": 0.04,
+          "delivery": 0.28,
+          "end_to_end": 57.52
+        }
+      },
+      {
+        "ts_ms": 18000,
+        "speaker": "customer",
+        "text": "Okay that sounds reasonable.",
+        "latency_ms": {
+          "asr": 63.46,
+          "signal_extraction": 0.13,
+          "nudge_generation": 0.02,
+          "delivery": 0.0,
+          "end_to_end": 63.61
+        }
+      },
+      {
+        "ts_ms": 21000,
+        "speaker": "agent",
+        "text": "Great, I'll email you the paperwork for the Civic today.",
+        "latency_ms": {
+          "asr": 78.68,
+          "signal_extraction": 0.08,
+          "nudge_generation": 0.02,
+          "delivery": 0.0,
+          "end_to_end": 78.78
+        }
+      }
+    ],
+    "nudges_fired": [
+      {
+        "type": "missed_cross_sell",
+        "topic": "cross_sell",
+        "text": "Customer mentioned a second vehicle -> Suggest the multi-vehicle offer.",
+        "confidence": 0.8,
+        "priority": 3,
+        "evidence_text": "Sounds good, and yeah I also have a motorcycle as well that I ride on weekends.",
+        "fired_at_ms": 10000,
+        "expires_at": 25000
+      },
+      {
+        "type": "compliance_gap",
+        "topic": "compliance",
+        "text": "Pricing mentioned without required disclosure -> Remind the agent to state terms/underwriting disclosure before proceeding.",
+        "confidence": 0.9,
+        "priority": 0,
+        "evidence_text": "Got it. So for the Civic, our standard rate would be around 1200 dollars a year.",
+        "fired_at_ms": 14000,
+        "expires_at": 29000
+      }
+    ],
+    "all_events": [
+      {
+        "signal": {
+          "type": "missed_cross_sell",
+          "confidence": 0.8,
+          "topic": "cross_sell",
+          "evidence_text": "Sounds good, and yeah I also have a motorcycle as well that I ride on weekends.",
+          "speaker": "customer"
+        },
+        "now_ms": 10000,
+        "action": "fired"
+      },
+      {
+        "signal": {
+          "type": "buying_signal",
+          "confidence": 0.75,
+          "topic": "cross_sell",
+          "evidence_text": "Sounds good, and yeah I also have a motorcycle as well that I ride on weekends.",
+          "speaker": "customer"
+        },
+        "now_ms": 10000,
+        "action": "suppressed_topic_already_active"
+      },
+      {
+        "signal": {
+          "type": "compliance_gap",
+          "confidence": 0.9,
+          "topic": "compliance",
+          "evidence_text": "Got it. So for the Civic, our standard rate would be around 1200 dollars a year.",
+          "speaker": "agent"
+        },
+        "now_ms": 14000,
+        "action": "fired"
+      }
+    ]
+  },
+  {
+    "scenario": "2_compliance_gap.json",
+    "chunks": [
+      {
+        "ts_ms": 0,
+        "speaker": "agent",
+        "text": "Hi, thanks for calling, how can I help?",
+        "latency_ms": {
+          "asr": 107.81,
+          "signal_extraction": 0.09,
+          "nudge_generation": 0.02,
+          "delivery": 0.0,
+          "end_to_end": 107.92
+        }
+      },
+      {
+        "ts_ms": 3000,
+        "speaker": "customer",
+        "text": "I'd like a quote for health insurance for myself.",
+        "latency_ms": {
+          "asr": 162.93,
+          "signal_extraction": 0.14,
+          "nudge_generation": 0.01,
+          "delivery": 0.0,
+          "end_to_end": 163.08
+        }
+      },
+      {
+        "ts_ms": 7000,
+        "speaker": "agent",
+        "text": "Sure. Based on your age, the premium for our Advantage plan would be about 11,200 rupees per year.",
+        "latency_ms": {
+          "asr": 69.28,
+          "signal_extraction": 0.07,
+          "nudge_generation": 0.03,
+          "delivery": 0.21,
+          "end_to_end": 69.59
+        }
+      },
+      {
+        "ts_ms": 11000,
+        "speaker": "customer",
+        "text": "Okay, that works for me, let's proceed with that.",
+        "latency_ms": {
+          "asr": 141.06,
+          "signal_extraction": 0.12,
+          "nudge_generation": 0.01,
+          "delivery": 0.0,
+          "end_to_end": 141.19
+        }
+      },
+      {
+        "ts_ms": 14000,
+        "speaker": "agent",
+        "text": "Perfect, I'll get that set up for you right away.",
+        "latency_ms": {
+          "asr": 93.47,
+          "signal_extraction": 0.07,
+          "nudge_generation": 0.02,
+          "delivery": 0.0,
+          "end_to_end": 93.56
+        }
+      }
+    ],
+    "nudges_fired": [
+      {
+        "type": "compliance_gap",
+        "topic": "compliance",
+        "text": "Pricing mentioned without required disclosure -> Remind the agent to state terms/underwriting disclosure before proceeding.",
+        "confidence": 0.9,
+        "priority": 0,
+        "evidence_text": "Sure. Based on your age, the premium for our Advantage plan would be about 11,200 rupees per year.",
+        "fired_at_ms": 7000,
+        "expires_at": 22000
+      }
+    ],
+    "all_events": [
+      {
+        "signal": {
+          "type": "compliance_gap",
+          "confidence": 0.9,
+          "topic": "compliance",
+          "evidence_text": "Sure. Based on your age, the premium for our Advantage plan would be about 11,200 rupees per year.",
+          "speaker": "agent"
+        },
+        "now_ms": 7000,
+        "action": "fired"
+      }
+    ]
+  },
+  {
+    "scenario": "3_rising_frustration.json",
+    "chunks": [
+      {
+        "ts_ms": 0,
+        "speaker": "agent",
+        "text": "Hi, thanks for calling, this is Sam, how can I help?",
+        "latency_ms": {
+          "asr": 170.69,
+          "signal_extraction": 0.04,
+          "nudge_generation": 0.01,
+          "delivery": 0.0,
+          "end_to_end": 170.74
+        }
+      },
+      {
+        "ts_ms": 3000,
+        "speaker": "customer",
+        "text": "I've called about this billing issue twice already this week.",
+        "latency_ms": {
+          "asr": 87.58,
+          "signal_extraction": 0.1,
+          "nudge_generation": 0.03,
+          "delivery": 0.0,
+          "end_to_end": 87.7
+        }
+      },
+      {
+        "ts_ms": 6000,
+        "speaker": "agent",
+        "text": "I'm sorry to hear that, let me pull up your account.",
+        "latency_ms": {
+          "asr": 154.91,
+          "signal_extraction": 0.08,
+          "nudge_generation": 0.02,
+          "delivery": 0.0,
+          "end_to_end": 155.01
+        }
+      },
+      {
+        "ts_ms": 10000,
+        "speaker": "customer",
+        "text": "This is ridiculous, I've said this twice now and nothing has changed.",
+        "latency_ms": {
+          "asr": 96.39,
+          "signal_extraction": 0.29,
+          "nudge_generation": 0.07,
+          "delivery": 0.24,
+          "end_to_end": 96.99
+        }
+      },
+      {
+        "ts_ms": 13000,
+        "speaker": "agent",
+        "text": "I understand, give me one more moment to check the details.",
+        "latency_ms": {
+          "asr": 120.35,
+          "signal_extraction": 0.06,
+          "nudge_generation": 0.01,
+          "delivery": 0.0,
+          "end_to_end": 120.42
+        }
+      },
+      {
+        "ts_ms": 17000,
+        "speaker": "customer",
+        "text": "Honestly I'm getting really frustrated with this whole process.",
+        "latency_ms": {
+          "asr": 124.23,
+          "signal_extraction": 0.12,
+          "nudge_generation": 0.01,
+          "delivery": 0.0,
+          "end_to_end": 124.35
+        }
+      },
+      {
+        "ts_ms": 20000,
+        "speaker": "agent",
+        "text": "That's completely fair, I can see the duplicate charge now and I'm reversing it.",
+        "latency_ms": {
+          "asr": 115.19,
+          "signal_extraction": 0.07,
+          "nudge_generation": 0.01,
+          "delivery": 0.0,
+          "end_to_end": 115.27
+        }
+      },
+      {
+        "ts_ms": 24000,
+        "speaker": "customer",
+        "text": "Okay, thank you, I appreciate you sorting it out.",
+        "latency_ms": {
+          "asr": 57.36,
+          "signal_extraction": 0.13,
+          "nudge_generation": 0.01,
+          "delivery": 0.0,
+          "end_to_end": 57.5
+        }
+      }
+    ],
+    "nudges_fired": [
+      {
+        "type": "rising_frustration",
+        "topic": "sentiment",
+        "text": "Customer frustration is rising -> Acknowledge the concern before continuing.",
+        "confidence": 0.9,
+        "priority": 2,
+        "evidence_text": "This is ridiculous, I've said this twice now and nothing has changed.",
+        "fired_at_ms": 10000,
+        "expires_at": 25000
+      }
+    ],
+    "all_events": [
+      {
+        "signal": {
+          "type": "rising_frustration",
+          "confidence": 0.9,
+          "topic": "sentiment",
+          "evidence_text": "This is ridiculous, I've said this twice now and nothing has changed.",
+          "speaker": "customer"
+        },
+        "now_ms": 10000,
+        "action": "fired"
+      }
+    ]
+  },
+  {
+    "scenario": "4_noisy_ambiguous.json",
+    "chunks": [
+      {
+        "ts_ms": 0,
+        "speaker": "agent",
+        "text": "Hi, thanks for calling, how can I help you today?",
+        "latency_ms": {
+          "asr": 50.73,
+          "signal_extraction": 0.07,
+          "nudge_generation": 0.01,
+          "delivery": 0.0,
+          "end_to_end": 50.81
+        }
+      },
+      {
+        "ts_ms": 3000,
+        "speaker": "customer",
+        "text": "Yeah so, I used to have another car but I sold it last year, just have the Civic now.",
+        "latency_ms": {
+          "asr": 177.74,
+          "signal_extraction": 0.14,
+          "nudge_generation": 0.01,
+          "delivery": 0.0,
+          "end_to_end": 177.89
+        }
+      },
+      {
+        "ts_ms": 6000,
+        "speaker": "agent",
+        "text": "Sure, let's look into coverage options for your Civic.",
+        "latency_ms": {
+          "asr": 95.24,
+          "signal_extraction": 0.05,
+          "nudge_generation": 0.01,
+          "delivery": 0.0,
+          "end_to_end": 95.3
+        }
+      },
+      {
+        "ts_ms": 10000,
+        "speaker": "customer",
+        "text": "My neighbor's car got broken into recently, kind of scary.",
+        "latency_ms": {
+          "asr": 162.52,
+          "signal_extraction": 0.13,
+          "nudge_generation": 0.01,
+          "delivery": 0.0,
+          "end_to_end": 162.66
+        }
+      },
+      {
+        "ts_ms": 13000,
+        "speaker": "agent",
+        "text": "That's unfortunate to hear, thankfully we do cover theft.",
+        "latency_ms": {
+          "asr": 117.98,
+          "signal_extraction": 0.05,
+          "nudge_generation": 0.01,
+          "delivery": 0.0,
+          "end_to_end": 118.04
+        }
+      },
+      {
+        "ts_ms": 17000,
+        "speaker": "customer",
+        "text": "Great, just great, another form to fill out I guess.",
+        "latency_ms": {
+          "asr": 150.36,
+          "signal_extraction": 0.12,
+          "nudge_generation": 0.01,
+          "delivery": 0.0,
+          "end_to_end": 150.49
+        }
+      },
+      {
+        "ts_ms": 20000,
+        "speaker": "agent",
+        "text": "It's a short form, should only take two minutes.",
+        "latency_ms": {
+          "asr": 58.08,
+          "signal_extraction": 0.05,
+          "nudge_generation": 0.01,
+          "delivery": 0.0,
+          "end_to_end": 58.13
+        }
+      },
+      {
+        "ts_ms": 23000,
+        "speaker": "customer",
+        "text": "Sure sure, no big deal, let's just get it done.",
+        "latency_ms": {
+          "asr": 158.08,
+          "signal_extraction": 0.21,
+          "nudge_generation": 0.01,
+          "delivery": 0.0,
+          "end_to_end": 158.3
+        }
+      }
+    ],
+    "nudges_fired": [],
+    "all_events": [
+      {
+        "signal": {
+          "type": "missed_cross_sell",
+          "confidence": 0.15,
+          "topic": "cross_sell",
+          "evidence_text": "Yeah so, I used to have another car but I sold it last year, just have the Civic now.",
+          "speaker": "customer"
+        },
+        "now_ms": 3000,
+        "action": "suppressed_low_confidence"
+      }
+    ]
+  }
+]

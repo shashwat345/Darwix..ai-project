@@ -1,0 +1,19 @@
+LEAD QUALIFICATION AND ELIGIBILITY RULES - INTERNAL
+
+Eligibility for new health insurance policy:
+- Applicant age must be between 18 and 65 years for Basic/Advantage plans.
+- Applicants aged 61-75 are only eligible for the Senior Citizen plan.
+- Above 75 years: not eligible for new policy issuance (refer to underwriting team).
+- Applicant must be an Indian resident with valid ID proof (Aadhaar/PAN/Passport).
+- Smokers and tobacco users can still be insured but attract a 15-25% premium loading.
+- Applicants with existing diagnosed critical illness (cancer, kidney failure, heart
+  surgery in last 2 years) require medical underwriting before quote can be finalized
+  and cannot be given an instant quote over a call.
+- Minimum sum insured for instant online/call qualification is 3 Lakh.
+- A lead is considered QUALIFIED if: age is in range, resident of India, no
+  disqualifying critical illness requiring underwriting, and contact details
+  (name + phone number) are captured.
+- A lead is INCOMPLETE if age, city, or contact number is missing.
+- A lead should be ESCALATED to a human agent if: applicant has a critical illness
+  needing underwriting, applicant requests to speak to a human, applicant is angry
+  or dissatisfied, or the query is outside the scope of this knowledge base.
